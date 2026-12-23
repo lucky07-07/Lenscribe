@@ -1,0 +1,10 @@
+<resources>
+    <color name="midnight">#111113</color>
+    <style name="LenscribeBase" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#E6C58A</item>
+        <item name="android:windowBackground">@drawable/launch</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="Lenscribe" parent="LenscribeBase" />
+</resources>

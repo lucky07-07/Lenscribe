@@ -1,0 +1,109 @@
+[
+  {
+    "file": "encoder.int8.onnx",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemotron-3.5-asr-streaming-0.6b-560ms-int8-2026-06-11.tar.bz2",
+    "size": 657601403,
+    "sha256": "012e9321373af99021415e0b0eb3ec827b4be3153be6f30d9b448fe65e896e68",
+    "license": "OpenMDW-1.1",
+    "archiveSize": 475271763,
+    "archiveHash": "c6bf5e0df765f9d5b43bc9e0536d4b4b3e7d40bdf5ecf13e45f134c51c05ae3a"
+  },
+  {
+    "file": "camp.onnx",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/3dspeaker_speech_campplus_sv_zh_en_16k-common_advanced.onnx",
+    "size": 28281165,
+    "sha256": "53cab20ba8f2eb2f6e2d89ecc18e88ef3222169b61b4419cbc13666744a4574b",
+    "license": "Apache-2.0"
+  },
+  {
+    "file": "gemma.gguf",
+    "url": "https://huggingface.co/unsloth/gemma-3-1b-it-GGUF/resolve/f0b45be0aac41bd6a100a4b5734cad5f67255bfb/gemma-3-1b-it-Q4_0.gguf",
+    "size": 721918496,
+    "sha256": "27ee88e03be02e9ba73def9a819d570d8ad73716e50769e87f374ae394b0276e",
+    "revision": "f0b45be0aac41bd6a100a4b5734cad5f67255bfb",
+    "license": "Gemma Terms of Use"
+  },
+  {
+    "file": "decoder.int8.onnx",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemotron-3.5-asr-streaming-0.6b-560ms-int8-2026-06-11.tar.bz2",
+    "size": 14978075,
+    "sha256": "19f9c98fc6d0a2c33a65a43b36fdb2e914c26c0aa9764be3aebc502a1e982fb0",
+    "license": "OpenMDW-1.1",
+    "archiveSize": 475271763,
+    "archiveHash": "c6bf5e0df765f9d5b43bc9e0536d4b4b3e7d40bdf5ecf13e45f134c51c05ae3a"
+  },
+  {
+    "file": "joiner.int8.onnx",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemotron-3.5-asr-streaming-0.6b-560ms-int8-2026-06-11.tar.bz2",
+    "size": 9504438,
+    "sha256": "4101c7c679a0bc30483794b27a059e34e79232aa2068d78d51231a22c8b0d7ce",
+    "license": "OpenMDW-1.1",
+    "archiveSize": 475271763,
+    "archiveHash": "c6bf5e0df765f9d5b43bc9e0536d4b4b3e7d40bdf5ecf13e45f134c51c05ae3a"
+  },
+  {
+    "file": "tokens.txt",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemotron-3.5-asr-streaming-0.6b-560ms-int8-2026-06-11.tar.bz2",
+    "size": 131440,
+    "sha256": "729cc103155bafa785f9cd45746cd41cabe97eab7182fc04d594129587958f8a",
+    "license": "OpenMDW-1.1",
+    "archiveSize": 475271763,
+    "archiveHash": "c6bf5e0df765f9d5b43bc9e0536d4b4b3e7d40bdf5ecf13e45f134c51c05ae3a"
+  },
+  {
+    "file": "silero.onnx",
+    "url": "https://raw.githubusercontent.com/snakers4/silero-vad/v5.1.2/src/silero_vad/data/silero_vad.onnx",
+    "size": 2327524,
+    "sha256": "2623a2953f6ff3d2c1e61740c6cdb7168133479b267dfef114a4a3cc5bdd788f",
+    "license": "MIT"
+  },
+  {
+    "file": "phase3.onnx",
+    "url": "https://huggingface.co/mobilebytesensei/betterflow-hindi-streaming-ctc/resolve/2c8ad90337fa5228dd182ab0525db1c71f18eb72/encoder.int8.onnx",
+    "size": 68954634,
+    "sha256": "e5758a0c0549063edf02fafc8af1be19d42715eb816d1b8f4d45e8de0fa6d039",
+    "license": "Apache-2.0"
+  },
+  {
+    "file": "phase3.txt",
+    "url": "https://huggingface.co/mobilebytesensei/betterflow-hindi-streaming-ctc/resolve/2c8ad90337fa5228dd182ab0525db1c71f18eb72/tokens.txt",
+    "size": 659,
+    "sha256": "800fa1703a555fe52fbd8271f1b3764c5911a94cd16e3b618333118aadd75771",
+    "license": "Apache-2.0"
+  },
+  {
+    "file": "en-encoder.onnx",
+    "url": "https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-en-2023-06-26/resolve/672fbf1b30579d6585301139bb363f42a0ad4a24/encoder-epoch-99-avg-1-chunk-16-left-128.int8.onnx",
+    "size": 71083163,
+    "sha256": "563fde436d16cf7607cf408cd6b30909819d03162652ef389c2450ced3f45ac1",
+    "license": "Apache-2.0"
+  },
+  {
+    "file": "en-decoder.onnx",
+    "url": "https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-en-2023-06-26/resolve/672fbf1b30579d6585301139bb363f42a0ad4a24/decoder-epoch-99-avg-1-chunk-16-left-128.onnx",
+    "size": 2092621,
+    "sha256": "7bf787f90b194b307e5a4ad6a34fadb4e748304c35f78a8d66358a05b13ee6ef",
+    "license": "Apache-2.0"
+  },
+  {
+    "file": "en-joiner.onnx",
+    "url": "https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-en-2023-06-26/resolve/672fbf1b30579d6585301139bb363f42a0ad4a24/joiner-epoch-99-avg-1-chunk-16-left-128.int8.onnx",
+    "size": 259335,
+    "sha256": "d944208d660d67c8d72cd2acaeac971fa5ceb8c80e76c1968148846fedd6e297",
+    "license": "Apache-2.0"
+  },
+  {
+    "file": "en-tokens.txt",
+    "url": "https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-en-2023-06-26/resolve/672fbf1b30579d6585301139bb363f42a0ad4a24/tokens.txt",
+    "size": 5048,
+    "sha256": "49e3c2646595fd907228b3c6787069658f67b17377c60aeb8619c4551b2316fb",
+    "license": "Apache-2.0"
+  },
+  {
+    "file": "lang95.onnx",
+    "url": "https://huggingface.co/Retr046/silero-lang95-onnx/resolve/a705ed098b2d2dea9ed4139db94ae74afe48a003/lang_classifier_95.onnx",
+    "size": 16972591,
+    "sha256": "12a91f706ad6ca5a5eba4e84a96739d077e56f121ec71db86a752f62e218a227",
+    "license": "MIT"
+  }
+]

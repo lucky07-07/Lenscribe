@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- A single curved L frames the three strokes of a voice. -->
+    <path android:strokeWidth="7.4" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M33.5,35.5 V60.5 C33.5,68.5 38.8,74 47,74 H69.5 M47.2,47.6 V59.5 M60.7,31.5 V60 M74,41.5 V55.5">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="linear" android:startX="31" android:startY="34" android:endX="73" android:endY="75">
+                <item android:offset="0" android:color="#C29254"/>
+                <item android:offset="0.28" android:color="#FFE9B7"/>
+                <item android:offset="0.47" android:color="#FFF1CF"/>
+                <item android:offset="0.76" android:color="#D6AD69"/>
+                <item android:offset="1" android:color="#F4DAAC"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

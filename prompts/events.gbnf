@@ -1,0 +1,1 @@
+label ::= "TASK" | "OPEN" | "DECISION" | "IDEA" | "DROP" | "CANCEL" | "DONE" | "QUESTION" | "POINT" | "SKIP"

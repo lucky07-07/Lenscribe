@@ -1,0 +1,5 @@
+The Android application uses AndroidX Compose and Room, Kotlin and Kotlin coroutines under Apache 2.0 (see sherpa.txt for the license). Silero VAD v5.1.2 is distributed under the included MIT notice in Silero.txt. Whisper Small multilingual Q5_1 from ggerganov/whisper.cpp uses the bundled Whisper license.
+Oriserve/Whisper-Hindi2Hinglish-Swift is a Whisper Base fine-tune. The GGML Q5_0 conversion is distributed by anish2305/airnote-hinglish-stt-ggml. Both model cards declare Apache 2.0. This build redistributes the converted weights unchanged.
+https://huggingface.co/Oriserve/Whisper-Hindi2Hinglish-Swift
+https://huggingface.co/anish2305/airnote-hinglish-stt-ggml
+https://github.com/snakers4/silero-vad/tree/v5.1.2

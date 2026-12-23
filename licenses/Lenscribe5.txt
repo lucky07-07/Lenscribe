@@ -1,0 +1,9 @@
+Lenscribe 5.0.1 speech routing
+
+Hindi: betterflow-hindi-streaming-ctc (mobilebytesensei), Apache 2.0.
+English: csukuangfj/sherpa-onnx-streaming-zipformer-en-2023-06-26, Apache 2.0.
+See sherpa.txt for Apache 2.0 terms.
+Hindi-English mixed speech: NVIDIA Nemotron streaming ASR, OpenMDW 1.1.
+Language classification: Silero language classifier 95, Silero Team, MIT, archived by Retr046/silero-lang95-onnx. See Silero.txt.
+ONNX Runtime C API, copyright Microsoft Corporation, MIT.
+Gemma 3 1B runs local classification and highlight selection. Retained notices also cover prior releases.

@@ -1,0 +1,15 @@
+B Recall on-device runtimes
+
+NVIDIA Nemotron 3.5 ASR Streaming 0.6B. Origin NVIDIA, exported to 560 ms int8 ONNX by k2-fsa/sherpa-onnx. See OpenMDW-1.1.
+https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b
+https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models
+
+Phase 3 Zipformer2 CTC, Apache License 2.0. Original by Vengadanathan and ONNX export by mobilebytesensei. Files renamed phase3.onnx and phase3.txt. Apache terms in qwen.txt.
+https://huggingface.co/Vengadanathan/hindi-hinglish-zipformer-ctc-streaming
+https://huggingface.co/mobilebytesensei/betterflow-hindi-streaming-ctc
+
+Alibaba Qwen2.5 Instruct GGUF, Apache License 2.0.
+3D-Speaker CAM++ from iic/3D-Speaker via sherpa-onnx, Apache License 2.0.
+sherpa-onnx 1.13.3, Apache License 2.0. ONNX Runtime, Microsoft, MIT.
+llama.cpp b6500 and whisper.cpp 1.8.2, MIT. The Whisper build includes an encoder-reuse and language restriction change by B Recall.
+OpenAI Whisper multilingual weights, MIT, in Whisper packages only.
