@@ -1,6 +1,6 @@
 # Recording and data handling
 
-[Home](../README.md) · [Architecture](architecture.md) · [Validation](testing.md)
+[Home](../README.md) · [Build and install](build.md) · [Architecture](architecture.md) · [Testing](testing.md)
 
 ## Recording safeguard
 
@@ -21,11 +21,18 @@ A hands-off launch on the OnePlus produced no new microphone event. Android repo
 
 The [application manifest](../mobile/src/main/AndroidManifest.xml) disables Android backup, removes internet permission and keeps the capture service private to the app. The [packaging check](../scripts/verify_offline.ps1) inspects the signed APK. Model downloads happen on the developer’s machine.
 
+## Audio retention
+
+**Keep recordings** is [on by default](../mobile/src/main/java/in/brecall/Desk.kt). When it is on, Lenscribe saves audio with the note for playback and recovery.
+
+Turning it off in **Settings** changes how future recordings are handled. Lenscribe still writes a local WAV while recording. When the session finishes, it attempts to remove the file after saving the note and checking whether it needs review. An interrupted save, a missing summary, uncertain segments or a deletion failure can leave the audio on the phone. See the [end of a recording session](../android/src/Session.java) and [review checks](../android/src/Journal.java).
+
+To remove audio from an existing note, open the note menu and choose **Delete audio**. This keeps the transcript and removes the recording used for playback and recovery. **Delete note** removes both.
+
 ## Controls
 
 - Get consent before recording and before enrolling a speaker. Pause or finish from the recording screen or notification.
-- Turn off **Keep recordings** if you do not need playback or recovery. Use **Delete audio** to remove retained audio from an existing note.
 - Removing a voice profile leaves earlier notes intact. Correct speaker labels within the individual note.
-- Copy, Share and Export text expose the selected content outside Lenscribe after confirmation. The receiving app controls its copy. Deleting the note cannot recall it.
+- **Copy**, **Share** and **Export text** send the current view’s text, including the title and timestamps, outside Lenscribe after confirmation. Audio is excluded. Deleting the note does not remove copies in other apps.
 
 Keep real recordings, personal transcripts, voice vectors, device logs and signing credentials out of repository files and issue reports. Use synthetic examples to reproduce problems.

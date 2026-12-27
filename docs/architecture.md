@@ -1,6 +1,6 @@
 # How a meeting becomes a note
 
-[Home](../README.md) · [Build](build.md) · [Privacy](privacy.md) · [Testing](testing.md)
+[Home](../README.md) · [Build and install](build.md) · [Privacy](privacy.md) · [Testing](testing.md)
 
 Lenscribe runs a speech pipeline during recording and a separate reasoning stage after the meeting. Each recognized interval keeps its original timestamps so a reader can trace an action back to speech.
 
@@ -45,6 +45,18 @@ Each segment is decoded once. There is no Whisper pass. A strong English opening
 Auto compares [voice embeddings](../core/Voices.java) across turns. Solo bypasses clustering and assigns Speaker 1 throughout. Speaker labels and the person responsible for a task are separate. Someone can assign work to another person.
 
 After speech finishes, Gemma processes batches of source lines with a [constrained grammar](../prompts/events.gbnf). [Memory](../core/Memory.java) and [DecisionGraph](../core/DecisionGraph.java) track supporting lines, revisions, cancellations and missing information. A failed inference batch falls back to source cues. A transcription error can carry through to a task, so reviewers should verify names and dates.
+
+### When a date changes
+
+The host tests feed transcript lines directly into the decision logic. These examples illustrate what the checks do when the words are already known.
+
+| Transcript excerpt | Expected result |
+| --- | --- |
+| “Monday launch confirmed” → “Maybe launch Tuesday” | The confirmed date stays Monday. The suggestion remains a proposal. |
+| “The launch is now confirmed for Wednesday” | The new confirmation supersedes Monday and retains a link to the earlier decision. |
+| “Maybe launch Monday” → “Maybe deliver samples Monday” → “Drop Monday” | The date matches two subjects. The cancellation stays unresolved. |
+
+See [revision tests](../tests/Checks.java) and [ambiguous dates](../tests/TemporalEvidenceTest.java). Microphone input adds another source of error. A missed word such as “maybe” can change what the checks see.
 
 ## Storage and presentation
 

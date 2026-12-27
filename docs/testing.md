@@ -1,6 +1,6 @@
 # Tests and device results
 
-[Home](../README.md) · [Build](build.md) · [Privacy](privacy.md)
+[Home](../README.md) · [Build and install](build.md) · [Privacy](privacy.md)
 
 ## Host tests
 
@@ -18,7 +18,13 @@ For the Compose screens and storage layer, install the [Android build tools](bui
 gradle -p mobile testDebugUnitTest
 ```
 
-[StudioTest](../mobile/src/test/java/in/brecall/StudioTest.kt) covers mode selection, confirmation, speaker correction, persistence and navigation. [Preview51Test](../mobile/src/test/java/in/brecall/Preview51Test.kt) draws the library, Solo mode, live captions and a saved transcript using synthetic content. The PNGs appear under `mobile/build/preview51/`.
+[StudioTest](../mobile/src/test/java/in/brecall/StudioTest.kt) covers mode selection, confirmation, speaker correction, persistence and navigation. [Preview51Test](../mobile/src/test/java/in/brecall/Preview51Test.kt) draws the library, Solo mode, live captions and a saved transcript using synthetic content. To regenerate just the screenshots, run the preview test from the repository root.
+
+```sh
+gradle -p mobile testDebugUnitTest --tests 'in.brecall.Preview51Test' --rerun-tasks
+```
+
+Inspect `library.png`, `solo.png`, `live.png` and `note.png` in `mobile/build/preview51/` before replacing the [published screenshots](images/). The preview injects example text directly into the UI. It illustrates the screens without testing recognition accuracy.
 
 ## 5.1.2 on a OnePlus CPH2805
 
